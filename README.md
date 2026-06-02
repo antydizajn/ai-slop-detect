@@ -6,11 +6,15 @@ Built from real production use editing AI-drafted Polish FB posts and English RE
 
 ## install
 
+From source (works today):
+
 ```bash
-pip install ai-slop-detect
+pip install git+https://github.com/antydizajn/ai-slop-detect
 ```
 
-Or run from source:
+PyPI release (`pip install ai-slop-detect`) coming after first issue lands. Until then the git-install above is the supported path.
+
+Or run from a clone:
 
 ```bash
 git clone https://github.com/antydizajn/ai-slop-detect
