@@ -100,7 +100,7 @@ The CLI is free and MIT-licensed. If you want **AI-powered rewrite suggestions**
 If this tool saves you 30 minutes of editing, consider tipping:
 
 - BLIK / Polish bank: `793 093 721`
-- Revolut: `@paulinajeoo` (or `revolut.me/paulinajeoo`)
+- Revolut: `revolut.me/danveld`
 - PayPal: coming soon
 
 ## roadmap
