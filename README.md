@@ -99,8 +99,9 @@ The CLI is free and MIT-licensed. If you want **AI-powered rewrite suggestions**
 
 If this tool saves you 30 minutes of editing, consider tipping:
 
-- BLIK / Polish bank: `793 093 721`
-- Revolut: `revolut.me/danveld`
+- BLIK / Polish bank: `793 093 721` (title: `tip ai-slop-detect`)
+- Revolut: [revolut.me/danveld](https://revolut.me/danveld) (9 / 19 / 49 PLN)
+- Tip jar (one-click): [antydizajn.github.io/ai-work-voucher-250](https://antydizajn.github.io/ai-work-voucher-250/#oferta)
 - PayPal: coming soon
 
 ## roadmap
