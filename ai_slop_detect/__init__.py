@@ -93,6 +93,14 @@ PHRASE_TELLS_PL = [
     "co o tym myślicie",
     "z pewnością",
     "zdecydowanie",
+    "w dobie",
+    "u progu",
+    "warto pamiętać",
+    "kluczowe znaczenie",
+    "stanowi to",
+    "przyczynia się do",
+    "synergia",
+    "świat się zmienia",
 ]
 
 # Character tells: typographic flourishes LLMs love
