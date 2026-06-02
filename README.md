@@ -111,6 +111,14 @@ If this tool saves you 30 minutes of editing, consider tipping:
 - GitHub Action wrapper
 - Configurable custom patterns via `.aisloprc.toml`
 
+## how this differs from scanaislop
+
+[scanaislop/aislop](https://github.com/scanaislop/aislop) (305+ stars) is the great companion tool for **code slop**: narrative comments, swallowed exceptions, as-any casts, dead code, oversized functions, across 7 programming languages (TS, JS, Python, Go, Rust, Ruby, PHP). Use it on your repo source.
+
+`ai-slop-detect` (this tool) is for **prose slop**: AI-generated text in markdown, blog posts, README files, FB posts, emails, documentation. 70+ phrase patterns across EN + PL, character-level tells (em-dash, curly quotes, decorative emoji), weak openers. Use it on your writing before publishing.
+
+The two tools complement each other on a full-stack ship: scanaislop catches what your AI coding agent left in `.ts`, this catches what your AI writing assistant left in `.md`.
+
 ## contributing
 
 Pattern PRs welcome. New phrase? Open an issue with three real examples and the source LLM. We add patterns that catch real AI text without flagging human writing.
