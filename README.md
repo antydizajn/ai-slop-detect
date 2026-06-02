@@ -104,6 +104,10 @@ If this tool saves you 30 minutes of editing, consider tipping:
 - Tip jar (one-click): [antydizajn.github.io/ai-work-voucher-250](https://antydizajn.github.io/ai-work-voucher-250/#oferta)
 - PayPal: coming soon
 
+## examples
+
+5 cold email templates that score 0/100 on this tool (CC0, MIT-friendly): [gist](https://gist.github.com/antydizajn/c627ddbcee278775f7163387ed25d820)
+
 ## roadmap
 
 - HTML report with line highlighting
