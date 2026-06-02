@@ -117,9 +117,15 @@ Pattern PRs welcome. New phrase? Open an issue with three real examples and the 
 
 ## paid version (optional)
 
-If you want the same scan plus a manual review (paragraph rhythm, abstraction-stacking, things regex cannot catch) plus a Polish pattern list that ships ahead of the open-source one, there is a 39 PLN audit service: https://antydizajn.github.io/ai-work-voucher-250/ai-slop-audit-pl/
+If you want a quick scan with top 5 AI-tells and 1-line fix per pattern, there's an even cheaper voucher: **19 PLN** (lowest barrier, 12h, up to 800 words): https://antydizajn.github.io/ai-work-voucher-250/ai-tells-quickscan/
 
-If you want full rewrite of LLM-drafted Polish into natural-tone Polish: 49 PLN, https://antydizajn.github.io/ai-work-voucher-250/honest-polish-output/
+If you want the same scan plus a manual review (paragraph rhythm, abstraction-stacking, things regex cannot catch) plus a Polish pattern list that ships ahead of the open-source one, there is a **39 PLN audit** service (up to 1500 words, 24h): https://antydizajn.github.io/ai-work-voucher-250/ai-slop-audit-pl/
+
+If you want full rewrite of LLM-drafted Polish into natural-tone Polish: **49 PLN, 4h**, https://antydizajn.github.io/ai-work-voucher-250/honest-polish-output/
+
+Also doing graphic design with same anti-AI-slop discipline (no plastic, no AI-warped hands): **logo design 49 PLN** (SVG + PNG + favicon + 3 alternatives, 48h, nano-banana/FLUX ideation + Affinity hand-tune): https://antydizajn.github.io/ai-work-voucher-250/gniewka-logo/
+
+Full offer hub (20 vouchers, 19-1000 PLN): https://antydizajn.github.io/ai-work-voucher-250/
 
 The CLI in this repo stays free, MIT, and feature-complete for the patterns it ships with.
 
